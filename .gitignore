@@ -1,0 +1,33 @@
+# Questa/ModelSim build artifacts
+work/
+*.qdb
+*.qpg
+*.qtl
+*.wlf
+transcript
+modelsim.ini
+
+# Simulation outputs
+qrun.out/
+qwave.db
+qwave.db.lock
+visualizer.ses
+.visualizer/
+run.log
+
+# Temporary files
+*.log
+certe_dump.xml
+design.bin
+wave.do
+
+# Binary files
+sehanki2_p2
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
